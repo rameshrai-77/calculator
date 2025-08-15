@@ -1,0 +1,55 @@
+body{
+    background-image: url(anime.jpg);
+   background-size: cover;
+    background-repeat: no-repeat;
+}
+#main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+input{
+    height: 35px;
+    width: 210px;
+    border: 1px solid black;
+    outline: none;
+    border-radius: 12px;
+    text-align: right;
+    font-size: 20px;
+    padding-right: 10px;
+}
+#calc{
+   
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgb(0, 0, 0);
+    height: 480px;
+    width: 270px;
+    border-radius: 20px;
+
+}
+button{
+    cursor: pointer;
+    height: 45px;
+    width: 45px;
+    background-color:black;
+    color: white;
+    border-radius: 34%;
+    border: none;
+    column-gap: 60px;
+  
+   
+}
+button:hover{
+    background-color: rgb(28, 255, 236);
+}
+.buttons{
+    display: flex;
+    column-gap: 10px;
+    
+}
